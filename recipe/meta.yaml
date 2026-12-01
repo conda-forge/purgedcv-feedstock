@@ -1,5 +1,5 @@
 {% set name = "purgedcv" %}
-{% set version = "1.0.2" %}
+{% set version = "1.0.3" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2b937ae9afba07b75917e1c864004c730074c0b6b3be90eaa3920519b17089b5
+  sha256: 52ca504f8168e63d616636c5e95b835a3c35406b0d8a480f6f1a17e0ff709b0f
 
 build:
   noarch: python
